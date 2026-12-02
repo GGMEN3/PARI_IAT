@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-512.png">
+  <title>Счётчик пар</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Аналитика пар</h1>
+    <div class="stats">
+      <div class="box">
+        <span class="label">Прошло</span>
+        <strong id="passed-pairs">0 пар</strong>
+        <small id="passed-hours">0 ч</small>
+      </div>
+      <div class="box">
+        <span class="label">Осталось</span>
+        <strong id="left-pairs">0 пар</strong>
+        <small id="left-hours">0 ч</small>
+      </div>
+    </div>
+    <p id="status" class="status">Загрузка данных...</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
